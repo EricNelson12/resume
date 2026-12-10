@@ -35,18 +35,18 @@ Full-stack software engineer with 9 years of experience building scalable web, m
 - Improved ASP.NET application accessibility to WCAG AA compliance standards
 - Provisioned and managed Azure VMs and related infrastructure components
 
-### BC Cancer Agency
-**Software Engineer** · May 2016
-
-- Developed 3D simulation tools to detect collisions in radiation therapy systems, collaborating with medical researchers
-- Contributed to analytics dashboards and DICOM de-identification tools for research data workflows
-
 ### University of British Columbia
-**Lecturer, Physics Teaching Assistant** · August 2016 – December 2016
+**Physics Teaching Assistant** · August 2016 – December 2016
 
 - Completed a three-week "Effective Teaching Strategies" certificate from the Centre for Teaching and Learning
 - Instructed PHYS 112 (T13) for first-year physics students
 - Delivered lectures and provided individual in-class tutoring
+
+### BC Cancer Agency
+**Software Engineer (Contract)** · May 2016 – December 2021
+
+- Developed 3D simulation tools to detect collisions in radiation therapy systems, collaborating with medical researchers
+- Contributed to analytics dashboards and DICOM de-identification tools for research data workflows
 
 ### Axxess Industries
 **Software Developer / Technician** · 2013 – 2015
@@ -71,17 +71,17 @@ Installed and maintained communication systems for municipal infrastructure.
 
 Experience implementing, designing, and troubleshooting circuits with radio, microprocessor, and sensor components.
 
-## Volunteering
-
-### Vancouver Hack Space
-**Project Management / Community Engagement**
-
-Facilitating community discussions and driving a new project to improve physical security at the space.
+## Volunteer Experience
 
 ### Vancouver Tool Library
 **Volunteer Web Developer** · November 2025 – Present
 
 Contributing to accessibility-focused website overhaul.
+
+### Vancouver Hack Space
+**Project Management / Community Engagement** · July 2025 – Present
+
+Facilitating community discussions and driving a new project to improve physical security at the space.
 
 ### MOBY Community Garden
 **Vice President** · May 2023 – Present
@@ -94,7 +94,7 @@ Contributing to accessibility-focused website overhaul.
 
 Supported operations, outreach, and event logistics.
 
-## Certificates
+## Certifications
 
 ### Machine Learning — Stanford Online
 July 2020 · [Verify](https://www.coursera.org/account/accomplishments/verify/97G2BTJYF45H)
